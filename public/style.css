@@ -1,0 +1,55 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+  display: flex;
+}
+#menu {
+  width: 250px;
+  background: #f3f3f3;
+  padding: 20px;
+  height: 100vh;
+  box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+}
+#tabs {
+  list-style: none;
+  padding: 0;
+}
+#tabs li {
+  margin-bottom: 10px;
+}
+#tabs button {
+  width: 100%;
+  padding: 10px;
+  text-align: left;
+  border: 1px solid #ccc;
+  background: white;
+  cursor: pointer;
+  border-radius: 4px;
+}
+#tabs button.active {
+  background: #007bff;
+  color: white;
+}
+#conteudo {
+  flex: 1;
+  padding: 30px;
+}
+.card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+}
+input, select {
+  padding: 8px;
+  width: 100%;
+  margin-bottom: 10px;
+}
+button.salvar {
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+}
